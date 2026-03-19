@@ -25,6 +25,12 @@ export const metadata: Metadata = {
     "alimentação",
     "app lista compras",
   ],
+  icons: {
+    // Next.js (App Router) uses this for the browser tab icon and device icons.
+    icon: "/images/icon-market-list.png",
+    apple: "/images/icon-market-list.png",
+    shortcut: "/images/icon-market-list.png",
+  },
   openGraph: {
     title: "ListByMarket – Lista de compras e plano de refeições com IA",
     description:

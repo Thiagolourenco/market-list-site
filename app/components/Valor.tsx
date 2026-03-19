@@ -16,7 +16,7 @@ export function Valor() {
           transition={{ duration: 0.5 }}
           className="text-xl sm:text-2xl font-semibold text-[var(--color-text)]"
         >
-          Organize compras e refeições em um só lugar
+          Tudo o que você precisa em um só lugar
         </motion.p>
         <motion.p
           initial={{ opacity: 0, y: 20 }}
@@ -24,7 +24,9 @@ export function Valor() {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="mt-4 text-[var(--color-text-muted)]"
         >
-          Menos tempo no mercado, mais tempo para o que importa. Listas inteligentes, plano semanal com IA e receitas que cabem no seu dia a dia.
+          Você vai ao mercado, compra tudo… mas na hora de cozinhar, não sabe o que fazer. Resultado:
+          tempo perdido, estresse e desperdício. O ListByMarket conecta sua lista de compras com um
+          plano semanal inteligente e receitas prontas para o dia a dia.
         </motion.p>
       </div>
     </section>

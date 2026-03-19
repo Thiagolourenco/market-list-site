@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 const storeLinks = [
   { label: "App Store", href: "#" },
   { label: "Google Play", href: "#" },
@@ -17,9 +19,16 @@ export function Footer() {
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
           <div className="flex items-center gap-2 font-bold">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--color-primary)] text-white text-lg">
-              L
-            </span>
+            <div className="relative h-9 w-9 overflow-hidden rounded-xl">
+              <Image
+                src="/images/icon-market-list.png"
+                alt="ListByMarket"
+                fill
+                sizes="36px"
+                className="object-cover"
+                priority
+              />
+            </div>
             ListByMarket
           </div>
           <div className="flex flex-wrap gap-6">

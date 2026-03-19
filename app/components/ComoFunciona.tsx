@@ -6,18 +6,20 @@ import { motion, useInView } from "framer-motion";
 const steps = [
   {
     step: 1,
-    title: "Crie sua lista",
-    description: "Adicione itens por categoria (produce, laticínios, etc.) ou importe do plano semanal.",
+    title: "Organize suas compras",
+    description:
+      "Organize por categoria e, se quiser, use uma foto para descobrir o que cozinhar na hora.",
   },
   {
     step: 2,
-    title: "Gere o plano",
-    description: "A IA sugere refeições para a semana com base nas suas preferências e no que você tem em casa.",
+    title: "Planejamento automático",
+    description: "Gere um plano semanal completo com base no que você já comprou.",
   },
   {
     step: 3,
-    title: "Cozinhe e aproveite",
-    description: "Siga o passo a passo das receitas, com timer e dicas do chef IA. Marque o que já cozinhou.",
+    title: "Receitas passo a passo",
+    description:
+      "Cozinhe com segurança usando instruções simples e timer integrado.",
   },
 ];
 

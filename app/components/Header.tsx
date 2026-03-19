@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 
 const navLinks = [
   { href: "#beneficios", label: "Benefícios" },
@@ -27,9 +28,16 @@ export function Header() {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a href="#" className="flex items-center gap-2 font-bold text-[var(--color-text)]">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--color-primary)] text-white text-lg">
-            L
-          </span>
+          <div className="relative h-9 w-9 overflow-hidden rounded-xl">
+            <Image
+              src="/images/icon-market-list.png"
+              alt="ListByMarket"
+              fill
+              sizes="36px"
+              className="object-cover"
+              priority
+            />
+          </div>
           ListByMarket
         </a>
 
