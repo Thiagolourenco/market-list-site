@@ -6,8 +6,8 @@ const storeLinks = [
 ];
 
 const legalLinks = [
-  { label: "Termos de Uso", href: "/termos" },
-  { label: "Política de Privacidade", href: "/privacidade" },
+  { label: "Termos de Uso", href: "/terms" },
+  { label: "Política de Privacidade", href: "/privacy" },
   { label: "Contato", href: "mailto:contato@listbymarket.app" },
 ];
 
